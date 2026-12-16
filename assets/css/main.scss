@@ -2,7 +2,7 @@
 ---
 
 @use "variables" with (
-  $max-content-width: {{ site.max_width | default: "930px" }}
+  $max-content-width: {{site.max_width | default: "930px"}}
 );
 @use "themes";
 @use "layout";

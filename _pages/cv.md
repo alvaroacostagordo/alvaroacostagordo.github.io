@@ -14,7 +14,7 @@ nav_order: 3
     <p><a href="mailto:{{ cv.email | escape }}">{{ cv.email | escape }}</a> · {{ cv.location | escape }}</p>
   </section>
 
-  {% for section in cv.sections %}
+{% for section in cv.sections %}
     {% assign section_name = section[0] %}
     {% assign section_id = section_name | slugify | prepend: 'cv-' %}
     <section class="card cv-section" aria-labelledby="{{ section_id }}">
@@ -78,5 +78,5 @@ nav_order: 3
         {% endfor %}
       {% endif %}
     </section>
-  {% endfor %}
+{% endfor %}
 </div>
