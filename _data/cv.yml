@@ -1,0 +1,175 @@
+cv:
+  name: Álvaro Acosta Gordo
+  label: MSc student in Artificial Intelligence | “la Caixa” Foundation Fellow
+  email: alvaro.accg@gmail.com
+  location: London, United Kingdom
+  image: ""
+  social_networks:
+    - network: GitHub
+      username: alvaroacostagordo
+    - network: LinkedIn
+      username: alvaro-acosta-g
+
+  sections:
+    Education:
+      - institution: University College London (UCL)
+        location: London, United Kingdom
+        url: https://www.ucl.ac.uk/
+        program_url: https://www.ucl.ac.uk/study/prospective-students/graduate/courses/artificial-intelligence-biomedicine-and-healthcare-msc
+        area: Artificial Intelligence for Biomedicine and Healthcare
+        studyType: MSc
+        start_date: "2026-09"
+        end_date: present
+        highlights:
+          - Fully funded by a [“la Caixa” Foundation postgraduate fellowship](https://becarios.fundacionlacaixa.org/es/web/guest/becarios/alvaro-acosta-gordo-PFA26-02008F). Ranked first (1/69) in the Physics, Mathematics and Engineering selection panel.
+          - Expected completion in September 2027.
+
+      - institution: Universitat Pompeu Fabra (UPF)
+        location: Barcelona, Spain
+        url: https://www.upf.edu/
+        program_url: https://www.upf.edu/en/web/enginyeria/grau-en-enginyeria-biomedica
+        area: Biomedical Engineering
+        studyType: BSc
+        start_date: "2021-09"
+        end_date: "2026-03"
+        score: 8.59/10.00
+        highlights:
+          - Ranked fifth in the graduating cohort.
+          - Bachelor's thesis received the second-highest mark in the programme (9.70/10).
+          - Awarded a full-tuition scholarship by the Spanish Government in 2021 for academic excellence in Baccalaureate.
+
+      - institution: Drexel University
+        location: Philadelphia, United States
+        url: https://drexel.edu/
+        area: Biomedical Engineering
+        studyType: Study Abroad Programme
+        start_date: "2024-01"
+        end_date: "2024-06"
+        score: 3.95/4.00
+        highlights:
+          - Dean's List in both Winter and Spring 2024.
+          - Selected for three merit-based mobility awards — Drexel Global Student Ambassador Scholarship, AGAUR Catalan Grant and UPF World Scholarship.
+          - As a Global Student Ambassador, wrote about the international student experience for Drexel’s online platform.
+
+    Experience:
+      - company: University of Cambridge
+        position: Incoming Visiting Researcher – Geometric Deep Learning
+        location: Cambridge, United Kingdom
+        url: https://www.cst.cam.ac.uk/
+        start_date: "2027-05"
+        end_date: "2027-09"
+        highlights:
+          - Research visit with [Prof. Pietro Liò](https://www.cst.cam.ac.uk/~pl219/) and [Dr Tiago Azevedo](https://www.cst.cam.ac.uk/~tmla2/).
+          - Planned research on self-explainable graph neural networks and explanation faithfulness on dense graphs under perturbations and distribution shift.
+
+      - company: Accenture
+        position: AI Decision Science Analyst
+        location: Barcelona, Spain
+        url: https://www.accenture.com/es-es
+        start_date: "2025-09"
+        end_date: "2026-07"
+        highlights:
+          - Deployed ARIMA, Holt–Winters and Prophet forecasting models for medicine demand, achieving MAPE and WAPE below 10% and outperforming manual baselines.
+          - Developed anomaly detection models across more than one million records, using geocoding and spatial clustering to identify irregular dispensing patterns.
+
+      - company: Hospital del Mar Research Institute
+        position: AI Research Intern – Machine Learning and Medical Imaging
+        location: Barcelona, Spain
+        url: https://researchmar.net/en_index.html
+        start_date: "2025-07"
+        end_date: "2025-09"
+        highlights:
+          - Supervised by [Prof. Pablo Villoslada](https://hubalzheimerbcn.org/en/hub-members/equipment/pablo-villoslada/).
+          - Led radiomic feature extraction, statistical analysis and regularised regression on retinal OCT angiography data to investigate microvascular biomarkers in stroke and Alzheimer's disease.
+
+      - company: Hospital del Mar
+        position: Data Science Intern
+        location: Barcelona, Spain
+        url: https://www.hospitaldelmar.cat/en/
+        start_date: "2025-03"
+        end_date: "2025-07"
+        highlights:
+          - Designed a clinical AI pipeline combining NLP and predictive modelling to support earlier diagnostic testing, report automation and emergency department patient routing.
+          - The project was approved for implementation, with estimated annual savings exceeding €1.4 million.
+          - Developed regression models for six-hour glycaemic forecasting in patients with diabetes, in collaboration with Sanofi and Eurecat.
+
+      - company: Center for Brain and Cognition (UPF)
+        position: AI Research Intern – Computational Neuroscience
+        location: Barcelona, Spain
+        url: https://www.upf.edu/en/web/cbc
+        start_date: "2024-09"
+        end_date: "2025-07"
+        highlights:
+          - Supervised by [Prof. Gustavo Deco](https://www.upf.edu/en/web/cns/gustavo) and [Dr Paulina C. Dagnino](https://www.upf.edu/web/cns/people/-/asset_publisher/nuHTC1ASsTWy/content/bergo%C3%ADn-raphael/maximized).
+          - Applied Hopf whole-brain models and turbulence theory to quantify brain reorganisation after psilocybin and escitalopram treatment in depression.
+          - Developed machine learning models to distinguish treatment-related brain states and assess predictors of clinical response.
+          - Collaborated with researchers at the University of California, San Francisco (UCSF), the University of Oxford and Imperial College London. First and corresponding author of the resulting [bioRxiv preprint](https://doi.org/10.64898/2026.11.06.764626).
+
+    # Awards:
+    #   - title: “la Caixa” Foundation Fellowship for Postgraduate Studies Abroad
+    #     date: "2026"
+    #     awarder: “la Caixa” Foundation
+    #     summary: Fully funded postgraduate fellowship. Selected among 100 fellows and ranked first out of 69 candidates in the Physics, Mathematics and Engineering panel.
+    #
+    #   - title: Dean's List
+    #     date: "2024"
+    #     awarder: Drexel University
+    #     summary: Recognition for academic performance in both Winter and Spring terms.
+    #
+    #   - title: Merit-based international mobility awards
+    #     date: "2024"
+    #     awarder: Drexel University, AGAUR and Universitat Pompeu Fabra
+    #     summary: Drexel Global Student Ambassador Scholarship, AGAUR Catalan Grant and UPF World Scholarship.
+    #
+    #   - title: Full-tuition university scholarship
+    #     date: "2021"
+    #     awarder: Spanish Government
+    #     summary: Awarded for academic excellence in Baccalaureate (ranked third out of 170 students).
+
+    Selected Hackathons:
+      - name: ProtocolAI
+        event: AgentVerse 2026
+        location: London, United Kingdom
+        url: https://agentverse.uclai.co.uk/
+        date: "2026-11"
+        summary: UCL AI × Google DeepMind, Biotech track.
+        highlights:
+          - Built a Gemini-powered multi-agent system to review clinical trial protocols, simulate cohorts and propose revisions.
+
+      - name: RareCare+
+        event: HealthTech2030 Innovation Challenge 2025
+        location: Barcelona, Spain
+        url: https://www.healthtech2030.com/innovation-challenge2025
+        date: "2025-10"
+        summary: Semi-finalist (Alexion, AstraZeneca and Xartec Salut).
+        highlights:
+          - Designed a multimodal AI architecture for a clinician-in-the-loop platform monitoring paediatric atypical haemolytic uraemic syndrome.
+
+    Volunteering:
+      - company: Compass Health
+        position: Health Communications Volunteer
+        location: Everett, WA, United States (remote)
+        url: https://www.compasshealth.org/
+        date: "2025-06"
+        highlights:
+          - Adapted patient-facing mental health materials for medical accuracy and accessibility.
+
+    Certificates:
+      - name: AI for Medical Diagnosis
+        issuer: DeepLearning.AI
+      - name: Introduction to Generative AI
+        issuer: MIT Professional Education
+      - name: Introduction to Data Analytics
+        issuer: IBM
+      - name: Negotiation
+        issuer: ESADE Business School
+      - name: Reinvention with Agentic AI
+        issuer: Accenture / Stanford HAI
+
+    Languages:
+      - name: Spanish
+        summary: Native speaker
+      - name: Catalan
+        summary: Native speaker
+      - name: English
+        summary: Full professional proficiency (TOEFL iBT 112/120)
